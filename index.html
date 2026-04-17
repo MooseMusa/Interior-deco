@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<title>Brian Interior 254 | Interior Design Kenya</title>
+<meta name="description" content="Modern interior design services in Kenya. Transform your space with Brian Interior 254.">
+<meta name="keywords" content="Interior Design Kenya, Nairobi Interiors, House Design Kenya">
+<meta name="author" content="Brian Interior 254">
+
+<!-- Google -->
+<meta name="robots" content="index, follow">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:#0f0f0f;color:white;}
+
+nav{
+display:flex;justify-content:space-between;
+padding:20px 10%;background:#111;position:sticky;top:0;
+}
+
+nav h1{color:#C9A227;}
+
+nav a{color:white;margin-left:20px;text-decoration:none;}
+
+.hero{
+height:90vh;display:flex;align-items:center;justify-content:center;text-align:center;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6');
+background-size:cover;
+}
+
+.hero h2{font-size:3rem;}
+
+.btn{
+margin-top:20px;padding:12px 25px;background:#C9A227;border:none;cursor:pointer;
+}
+
+.section{padding:60px 10%;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;padding:20px;border-radius:10px;
+}
+
+.gallery img{width:100%;border-radius:10px;}
+
+/* FORM */
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+border:none;
+border-radius:5px;
+}
+
+/* MAP */
+iframe{width:100%;height:300px;border-radius:10px;}
+
+footer{text-align:center;padding:20px;background:#111;}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h1>Brian Interior 254</h1>
+<div>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h2>Transforming Spaces Into Luxury Living</h2>
+<p>Modern Interior Design | Kenya</p>
+
+<a href="https://wa.me/254704886564">
+<button class="btn">Get Quote on WhatsApp</button>
+</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section grid">
+<div class="card"><h3>Interior Design</h3></div>
+<div class="card"><h3>Furniture Setup</h3></div>
+<div class="card"><h3>Renovations</h3></div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery grid">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<img src="https://images.unsplash.com/photo-1618220179428-22790b461013">
+<img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7">
+</section>
+
+<!-- BOOKING SYSTEM -->
+<section id="booking" class="section">
+<h2>Book a Consultation</h2>
+
+<form onsubmit="sendBooking(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<input type="date" id="date" required>
+<textarea id="details" placeholder="Describe your project"></textarea>
+
+<button class="btn">Book Now</button>
+</form>
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section class="section">
+<h2>Follow Our Work</h2>
+
+<div class="grid">
+
+<!-- TikTok -->
+<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@BRIANINTERIOR254">
+</blockquote>
+
+<!-- Instagram -->
+<iframe src="https://www.instagram.com/p/"></iframe>
+
+</div>
+</section>
+
+<!-- LOCATION -->
+<section class="section">
+<h2>Our Location</h2>
+
+<iframe src="https://maps.google.com/maps?q=Nairobi&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<h2>Contact Us</h2>
+
+<p>📞 0704886564</p>
+
+<a href="https://wa.me/254704886564">
+<button class="btn">Chat on WhatsApp</button>
+</a>
+
+</section>
+
+<footer>
+<p>© 2026 Brian Interior 254</p>
+</footer>
+
+<script>
+// BOOKING → SEND TO WHATSAPP
+function sendBooking(e){
+e.preventDefault();
+
+let name = document.getElementById("name").value;
+let phone = document.getElementById("phone").value;
+let date = document.getElementById("date").value;
+let details = document.getElementById("details").value;
+
+let message = `Booking Request:%0AName: ${name}%0APhone: ${phone}%0ADate: ${date}%0ADetails: ${details}`;
+
+window.open(`https://wa.me/254704886564?text=${message}`);
+}
+</script>
+
+</body>
+</html>
